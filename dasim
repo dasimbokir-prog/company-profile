@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Profile - Tailwind</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-600 text-white">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between p-6">
+      <h1 class="text-2xl font-bold">Nama Perusahaan</h1>
+      <nav class="space-x-6">
+        <a href="#about" class="hover:underline">Tentang</a>
+        <a href="#services" class="hover:underline">Layanan</a>
+        <a href="#contact" class="hover:underline">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-cover bg-center text-white" style="background-image:url('https://picsum.photos/1200/600');">
+    <div class="bg-black/60">
+      <div class="max-w-6xl mx-auto text-center py-32 px-6">
+        <h2 class="text-4xl md:text-5xl font-bold mb-4">Selamat Datang di Perusahaan Kami</h2>
+        <p class="text-lg md:text-xl">Solusi profesional untuk bisnis Anda</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20">
+    <div class="max-w-4xl mx-auto text-center px-6">
+      <h3 class="text-3xl font-bold mb-6">Tentang Kami</h3>
+      <p class="text-gray-600">
+        Kami adalah perusahaan yang bergerak di bidang jasa dan solusi digital.
+        Fokus kami memberikan layanan berkualitas tinggi dan berorientasi hasil.
+      </p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-gray-100 py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-12">Layanan Kami</h3>
+
+      <div class="grid gap-8 md:grid-cols-3">
+        <div class="bg-white rounded-xl shadow p-8 text-center">
+          <h4 class="text-xl font-semibold text-blue-600 mb-4">Web Development</h4>
+          <p class="text-gray-600">Website profesional, cepat, dan responsive.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-8 text-center">
+          <h4 class="text-xl font-semibold text-blue-600 mb-4">Digital Marketing</h4>
+          <p class="text-gray-600">Strategi marketing untuk meningkatkan penjualan.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-8 text-center">
+          <h4 class="text-xl font-semibold text-blue-600 mb-4">Consulting</h4>
+          <p class="text-gray-600">Konsultasi bisnis dan teknologi terbaik.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10">Hubungi Kami</h3>
+
+      <form class="max-w-xl mx-auto space-y-4">
+        <input type="text" placeholder="Nama" required
+          class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600" />
+        <input type="email" placeholder="Email" required
+          class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600" />
+        <textarea rows="5" placeholder="Pesan"
+          class="w-full border rounded-lg px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+        <button type="submit"
+          class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">
+          Kirim Pesan
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-300 text-center py-6">
+    <p>&copy; 2026 Nama Perusahaan. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
